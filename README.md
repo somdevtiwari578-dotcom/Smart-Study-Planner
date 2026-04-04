@@ -2,6 +2,14 @@
 Smart Study Planner is a web-based tool that helps students organize their study schedules and track tasks. 
 This project is built purely with frontend technologies (HTML, CSS, JavaScript), without any backend or database.
 
+## Live Demo
+[View Live](https://somdevtiwari578-dotcom.github.io/Todo-App/) <!-- Replace with your GitHub Pages link -->
+
+## Screenshot
+> Add a screenshot of your app here after running it
+
+---
+
 ## ✨ Features
 - 🗓️ Create and manage study schedules  
 - ✅ Task tracking with completion status  
