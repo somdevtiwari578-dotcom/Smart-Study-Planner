@@ -7,6 +7,8 @@ This project is built purely with frontend technologies (HTML, CSS, JavaScript),
 
 ## Screenshot
 > Add a screenshot of your app here after running it
+> <img width="875" height="492" alt="image" src="https://github.com/user-attachments/assets/a2d2893a-1af5-4a85-8deb-10efcba49166" />
+
 
 ---
 
